@@ -1,0 +1,119 @@
+/* General Page Style */
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+padding:0;
+background:#0b2d77;
+color:#333;
+}
+
+/* Header */
+header{
+background:#0b2d77;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* Navigation Bar */
+nav{
+background:#0b2d77;
+text-align:center;
+padding:10px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+/* Sections */
+section{
+background:white;
+margin:20px;
+padding:20px;
+border-radius:8px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* Product Image */
+img{
+display:block;
+margin:auto;
+border-radius:8px;
+}
+
+/* Buttons */
+button{
+padding:10px 20px;
+margin:10px 5px;
+border:none;
+background:#0b2d77;
+color:white;
+font-size:15px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0e1b37;
+}
+
+/* Table */
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:10px;
+}
+
+table th{
+background:#0b2d77;
+color:white;
+padding:10px;
+}
+
+table td{
+padding:10px;
+text-align:center;
+}
+
+/* Lists */
+ul{
+padding-left:20px;
+}
+
+/* Form */
+form input, form textarea{
+width:100%;
+padding:8px;
+margin-top:5px;
+border:1px solid #b7aaaa;
+border-radius:5px;
+}
+
+input[type="submit"]{
+background:#101458;
+color:white;
+border:none;
+cursor:pointer;
+padding:10px;
+}
+
+input[type="submit"]:hover{
+background:#0e1b37;
+}
+
+/* Footer */
+footer{
+background:#0b2d77;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
